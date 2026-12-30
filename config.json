@@ -1,0 +1,8 @@
+{
+  "discord_token": "PUT_YOUR_BOT_TOKEN_HERE",
+  "lavalink_uri": "https://lavalink.cloudewave.in:443",
+  "lavalink_password": "cloudewave.in",
+  "default_volume": 80,
+  "image_changer_id": "PUT_USER_ID_HERE",
+  "auto_voice_channel_ids": []
+}

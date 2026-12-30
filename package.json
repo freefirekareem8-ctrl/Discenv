@@ -1,0 +1,12 @@
+{
+  "name": "arabic-discord-music-bot",
+  "version": "1.0.1",
+  "description": "Arabic Discord music bot using Discord.js and Lavalink",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "shoukaku": "^4.1.1"
+  }
+}
